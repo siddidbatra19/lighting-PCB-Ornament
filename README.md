@@ -1,4 +1,6 @@
 # LED Chaser PCB
+<img width="592" height="720" alt="PCB 3D view" src="https://github.com/user-attachments/assets/a5804be5-c563-41d0-9669-f68da44f47f4" />
+
 A simple LED chaser circuit designed and developed using KiCad. The PCB uses a NE555 timer and a CD4017 decade counter to create a sequential lighting effect across 10 LEDs.
 
 ## Project Overview
